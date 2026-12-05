@@ -560,8 +560,8 @@
       "sha256": "6c317987df28922e227ab3ac4e39090460d99b965bcb9c8da8f9a4493b705d00"
     },
     {
-      "file": "cobble-srv-features-1.0.0.jar",
-      "sha256": "c6a801d74924496be2b4e6b30560284e87bdd24ec8bc7830b05c0f679cf19a11"
+      "file": "cobble-clean-ui-1.0.0.jar",
+      "sha256": "93ce007c75adca50cde745f46ac11dfa59595894f98ebaab2294dbfa92b62d8d"
     }
   ]
 }
