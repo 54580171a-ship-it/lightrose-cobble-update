@@ -562,6 +562,10 @@
     {
       "file": "cobble-clean-ui-1.0.0.jar",
       "sha256": "e1e910e0cdb85e107cd09064b5f2b7ee0f7899c6576b0471a3957dec6caaa9ff"
+    },
+    {
+      "file": "cobble-all-features-1.0.0.jar",
+      "sha256": "4a2f933062807a9b4b2bd24639ebb2dd292be546e90faab09cf5990e4e08faa2"
     }
   ]
 }
