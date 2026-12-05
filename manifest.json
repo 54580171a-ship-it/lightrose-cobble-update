@@ -558,10 +558,6 @@
     {
       "file": "spawn-alias-1.0.0.jar",
       "sha256": "e8b4748e189ce87ae6f307b9bbc291ff145d2d6757886ad4c7032f621748a703"
-    },
-    {
-      "file": "cobblespawn-addon-1.0.0.jar",
-      "sha256": "e52aad19f1a7b1327f31900003595a99a58120162c49a9161ce16d008fb90ca7"
     }
   ]
 }
