@@ -192,6 +192,10 @@
       "sha256": "33894e95da3af59014b39d126586d5241e07ea39f8618763e30dab637405f95f"
     },
     {
+      "file": "cobble-srv-features-1.0.0.jar",
+      "sha256": "c6a801d74924496be2b4e6b30560284e87bdd24ec8bc7830b05c0f679cf19a11"
+    },
+    {
       "file": "cobbleadmin-1.0.0.jar",
       "sha256": "2916cd868d1ddb7e0a9722bb087d4eb0ec2788a6521111244f198c0aff5db67d"
     },
@@ -492,6 +496,10 @@
       "sha256": "d738e6a732878ea77bbc0d8542711ca313f2009acc0c83cc391fce61e1b53ec8"
     },
     {
+      "file": "spawn-alias-1.0.0.jar",
+      "sha256": "e8b4748e189ce87ae6f307b9bbc291ff145d2d6757886ad4c7032f621748a703"
+    },
+    {
       "file": "supermartijn642configlib-1.1.8-fabric-mc1.21.jar",
       "sha256": "63a29f2acf4be2c5ca89a81a046c1100111ad2865d9638f638e27ca161e7211c"
     },
@@ -554,10 +562,6 @@
     {
       "file": "zoomify-2.15.2+1.21.1.jar",
       "sha256": "6c317987df28922e227ab3ac4e39090460d99b965bcb9c8da8f9a4493b705d00"
-    },
-    {
-      "file": "spawn-alias-1.0.0.jar",
-      "sha256": "e8b4748e189ce87ae6f307b9bbc291ff145d2d6757886ad4c7032f621748a703"
     }
   ]
 }
