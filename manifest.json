@@ -192,6 +192,10 @@
       "sha256": "33894e95da3af59014b39d126586d5241e07ea39f8618763e30dab637405f95f"
     },
     {
+      "file": "cobble-srv-features-1.0.0.jar",
+      "sha256": "c6a801d74924496be2b4e6b30560284e87bdd24ec8bc7830b05c0f679cf19a11"
+    },
+    {
       "file": "cobbleadmin-1.0.0.jar",
       "sha256": "2916cd868d1ddb7e0a9722bb087d4eb0ec2788a6521111244f198c0aff5db67d"
     },
@@ -558,14 +562,6 @@
     {
       "file": "zoomify-2.15.2+1.21.1.jar",
       "sha256": "6c317987df28922e227ab3ac4e39090460d99b965bcb9c8da8f9a4493b705d00"
-    },
-    {
-      "file": "cobble-clean-ui-1.0.0.jar",
-      "sha256": "e1e910e0cdb85e107cd09064b5f2b7ee0f7899c6576b0471a3957dec6caaa9ff"
-    },
-    {
-      "file": "cobble-all-features-1.0.0.jar",
-      "sha256": "0e4737902672e1403b44606e61b4374778097e348607b8b942eca54c2009186e"
     }
   ]
 }
